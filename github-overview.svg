@@ -331,35 +331,35 @@
 <rect x="711" y="478" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="711" y="495" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="711" y="512" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="728" y="410" width="12" height="12" rx="3" fill="#0b2233"/>
+<rect x="728" y="410" width="12" height="12" rx="3" fill="#064e3b"/>
 <rect x="728" y="427" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="728" y="444" width="12" height="12" rx="3" fill="#0b2233"/>
+<rect x="728" y="444" width="12" height="12" rx="3" fill="#064e3b"/>
 <rect x="728" y="461" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="728" y="478" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="728" y="495" width="12" height="12" rx="3" fill="#0b2233"/>
+<rect x="728" y="478" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="728" y="495" width="12" height="12" rx="3" fill="#064e3b"/>
 <rect x="728" y="512" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="745" y="410" width="12" height="12" rx="3" fill="#064e3b"/>
-<rect x="745" y="427" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="745" y="444" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="745" y="410" width="12" height="12" rx="3" fill="#22e6a2"/>
+<rect x="745" y="427" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="745" y="444" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="745" y="461" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="745" y="478" width="12" height="12" rx="3" fill="#064e3b"/>
-<rect x="745" y="495" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="745" y="478" width="12" height="12" rx="3" fill="#0b2233"/>
+<rect x="745" y="495" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="745" y="512" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="762" y="410" width="12" height="12" rx="3" fill="#22e6a2"/>
-<rect x="762" y="427" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="762" y="410" width="12" height="12" rx="3" fill="#0b2233"/>
+<rect x="762" y="427" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="762" y="444" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="762" y="461" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="762" y="478" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="762" y="495" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="762" y="512" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="779" y="410" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="779" y="427" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="779" y="444" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="779" y="461" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="779" y="478" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="779" y="495" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="779" y="512" width="12" height="12" rx="3" fill="#0b2233"/>
-<rect x="796" y="410" width="12" height="12" rx="3" fill="#0b2233"/>
+<rect x="779" y="427" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="779" y="444" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="779" y="461" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="779" y="478" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="779" y="495" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="779" y="512" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="796" y="410" width="12" height="12" rx="3" fill="#064e3b"/>
 <rect x="796" y="427" width="12" height="12" rx="3" fill="#064e3b"/>
 <rect x="796" y="444" width="12" height="12" rx="3" fill="#064e3b"/>
 <rect x="796" y="461" width="12" height="12" rx="3" fill="#064e3b"/>
@@ -408,13 +408,7 @@
 <rect x="898" y="478" width="12" height="12" rx="3" fill="#064e3b"/>
 <rect x="898" y="495" width="12" height="12" rx="3" fill="#064e3b"/>
 <rect x="898" y="512" width="12" height="12" rx="3" fill="#064e3b"/>
-<rect x="915" y="410" width="12" height="12" rx="3" fill="#064e3b"/>
-<rect x="915" y="427" width="12" height="12" rx="3" fill="#064e3b"/>
-<rect x="915" y="444" width="12" height="12" rx="3" fill="#064e3b"/>
-<rect x="915" y="461" width="12" height="12" rx="3" fill="#064e3b"/>
-<rect x="915" y="478" width="12" height="12" rx="3" fill="#064e3b"/>
-<rect x="915" y="495" width="12" height="12" rx="3" fill="#064e3b"/>
-<rect x="915" y="512" width="12" height="12" rx="3" fill="#064e3b"/>
+<rect x="915" y="410" width="12" height="12" rx="3" fill="#0b2233"/>
 <text x="48" y="530" class="small">Less</text>
 <rect x="86" y="520" width="12" height="12" rx="3" fill="#0b2233"/>
 <rect x="104" y="520" width="12" height="12" rx="3" fill="#064e3b"/>
@@ -426,17 +420,17 @@
 <line x1="40" y1="597" x2="1060" y2="597" stroke="#123b58"/>
 <rect x="40" y="615" width="500" height="245" rx="18" class="card"/>
 <text x="62" y="650" class="h2">📚 Most Used Languages</text>
-<circle cx="155" cy="750" r="72" fill="none" stroke="#ED8B00" stroke-width="28" stroke-dasharray="268.09 184.30" stroke-dashoffset="0.00" transform="rotate(-90 155 750)"/>
-<circle cx="155" cy="750" r="72" fill="none" stroke="#3776AB" stroke-width="28" stroke-dasharray="184.30 268.09" stroke-dashoffset="-268.09" transform="rotate(-90 155 750)"/>
+<circle cx="155" cy="750" r="72" fill="none" stroke="#ED8B00" stroke-width="28" stroke-dasharray="269.82 182.57" stroke-dashoffset="0.00" transform="rotate(-90 155 750)"/>
+<circle cx="155" cy="750" r="72" fill="none" stroke="#3776AB" stroke-width="28" stroke-dasharray="182.57 269.82" stroke-dashoffset="-269.82" transform="rotate(-90 155 750)"/>
 <circle cx="155" cy="750" r="42" fill="#031426"/>
 <text x="155" y="747" text-anchor="middle" class="small">Top</text>
 <text x="155" y="764" text-anchor="middle" class="small">Languages</text>
 <circle cx="258" cy="677" r="6" fill="#ED8B00"/>
 <text x="272" y="682" class="small">Java</text>
-<text x="470" y="682" text-anchor="end" class="small">59.3%</text>
+<text x="470" y="682" text-anchor="end" class="small">59.6%</text>
 <circle cx="258" cy="703" r="6" fill="#3776AB"/>
 <text x="272" y="708" class="small">Python</text>
-<text x="470" y="708" text-anchor="end" class="small">40.7%</text>
+<text x="470" y="708" text-anchor="end" class="small">40.4%</text>
 <rect x="560" y="615" width="500" height="245" rx="18" class="card"/>
 <text x="582" y="650" class="h2">🔥 Coding Streak</text>
 <text x="582" y="690" class="label">Current Streak</text>
