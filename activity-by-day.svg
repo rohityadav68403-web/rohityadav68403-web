@@ -6,30 +6,30 @@
 <line x1="70" y1="195" x2="660" y2="195" stroke="#23496d"/>
 <line x1="70" y1="245" x2="660" y2="245" stroke="#23496d"/>
 <line x1="70" y1="295" x2="660" y2="295" stroke="#23496d"/>
-<text x="35" y="100" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">175</text>
-<text x="35" y="150" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">131</text>
+<text x="35" y="100" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">177</text>
+<text x="35" y="150" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">133</text>
 <text x="35" y="200" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">88</text>
 <text x="35" y="250" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">44</text>
 <text x="35" y="300" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">0</text>
-<rect x="84.6" y="96.1" width="55" height="198.9" rx="4" fill="#287cff"/>
-<text x="102.64285714285714" y="86.14285714285714" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">174</text>
+<rect x="84.6" y="98.4" width="55" height="196.6" rx="4" fill="#287cff"/>
+<text x="102.64285714285714" y="88.38983050847457" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">174</text>
 <text x="96.64285714285714" y="325" fill="#dbe7f5" font-size="14" font-family="Arial" font-weight="normal">Mon</text>
-<rect x="168.9" y="106.4" width="55" height="188.6" rx="4" fill="#21d18b"/>
-<text x="186.92857142857142" y="96.42857142857144" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">165</text>
+<rect x="168.9" y="108.6" width="55" height="186.4" rx="4" fill="#21d18b"/>
+<text x="186.92857142857142" y="98.55932203389833" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">165</text>
 <text x="180.92857142857142" y="325" fill="#dbe7f5" font-size="14" font-family="Arial" font-weight="normal">Tue</text>
-<rect x="253.2" y="103.0" width="55" height="192.0" rx="4" fill="#7747e8"/>
-<text x="271.2142857142857" y="93.0" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">168</text>
+<rect x="253.2" y="105.2" width="55" height="189.8" rx="4" fill="#7747e8"/>
+<text x="271.2142857142857" y="95.16949152542372" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">168</text>
 <text x="265.2142857142857" y="325" fill="#dbe7f5" font-size="14" font-family="Arial" font-weight="normal">Wed</text>
-<rect x="337.5" y="95.0" width="55" height="200.0" rx="4" fill="#ff9d32"/>
-<text x="355.50000000000006" y="85.0" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">175</text>
+<rect x="337.5" y="97.3" width="55" height="197.7" rx="4" fill="#ff9d32"/>
+<text x="355.50000000000006" y="87.25988700564972" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">175</text>
 <text x="349.50000000000006" y="325" fill="#dbe7f5" font-size="14" font-family="Arial" font-weight="normal">Thu</text>
-<rect x="421.8" y="108.7" width="55" height="186.3" rx="4" fill="#f04b5d"/>
-<text x="439.78571428571433" y="98.71428571428572" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">163</text>
+<rect x="421.8" y="110.8" width="55" height="184.2" rx="4" fill="#f04b5d"/>
+<text x="439.78571428571433" y="100.81920903954804" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">163</text>
 <text x="433.78571428571433" y="325" fill="#dbe7f5" font-size="14" font-family="Arial" font-weight="normal">Fri</text>
-<rect x="506.1" y="96.1" width="55" height="198.9" rx="4" fill="#19bce8"/>
-<text x="524.0714285714287" y="86.14285714285714" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">174</text>
+<rect x="506.1" y="95.0" width="55" height="200.0" rx="4" fill="#19bce8"/>
+<text x="524.0714285714287" y="85.0" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">177</text>
 <text x="518.0714285714287" y="325" fill="#dbe7f5" font-size="14" font-family="Arial" font-weight="normal">Sat</text>
-<rect x="590.4" y="113.3" width="55" height="181.7" rx="4" fill="#e843a8"/>
-<text x="608.3571428571429" y="103.28571428571428" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">159</text>
+<rect x="590.4" y="115.3" width="55" height="179.7" rx="4" fill="#e843a8"/>
+<text x="608.3571428571429" y="105.33898305084745" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">159</text>
 <text x="602.3571428571429" y="325" fill="#dbe7f5" font-size="14" font-family="Arial" font-weight="normal">Sun</text>
 </svg>
