@@ -11,8 +11,8 @@
 <text x="35" y="200" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">88</text>
 <text x="35" y="250" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">44</text>
 <text x="35" y="300" fill="#dbe7f5" font-size="13" font-family="Arial" font-weight="normal">0</text>
-<rect x="84.6" y="98.4" width="55" height="196.6" rx="4" fill="#287cff"/>
-<text x="102.64285714285714" y="88.38983050847457" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">174</text>
+<rect x="84.6" y="95.0" width="55" height="200.0" rx="4" fill="#287cff"/>
+<text x="102.64285714285714" y="85.0" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">177</text>
 <text x="96.64285714285714" y="325" fill="#dbe7f5" font-size="14" font-family="Arial" font-weight="normal">Mon</text>
 <rect x="168.9" y="108.6" width="55" height="186.4" rx="4" fill="#21d18b"/>
 <text x="186.92857142857142" y="98.55932203389833" fill="#f5f7fa" font-size="14" font-family="Arial" font-weight="bold">165</text>
